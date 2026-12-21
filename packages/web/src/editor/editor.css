@@ -3,7 +3,7 @@
 .editor .cm-editor { height: 100%; background: transparent; color: var(--ink); }
 .editor .cm-editor.cm-focused { outline: none; }
 .editor .cm-scroller { font-family: var(--font-serif); font-size: 17px; line-height: 1.65; padding: 36px 56px 48px var(--space-18); }
-.editor .cm-content { max-width: 72ch; padding: 0; caret-color: var(--ink); }
+.editor .cm-content { padding: 0; caret-color: var(--ink); }
 .editor .cm-line { padding: 0; }
 .editor .cm-cursor { border-left-color: var(--ink); }
 .editor .cm-selectionBackground, .editor .cm-focused .cm-selectionBackground { background: var(--accent-soft) !important; }
@@ -110,7 +110,7 @@
 /* With the side panel closed: a click on the commented text opens its thread (commentMarks.ts). */
 .editor .cm-commented-open { cursor: pointer; }
 /* With the side panel closed, a notice under each paragraph with comments (opens it). */
-.editor .cm-comment-notice { font: inherit; font-family: var(--font-sans); font-size: 13px; display: flex; align-items: center; gap: 8px; width: 100%; max-width: 72ch; min-height: var(--touch); margin: 4px 0 12px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); color: var(--ink); cursor: pointer; }
+.editor .cm-comment-notice { font: inherit; font-family: var(--font-sans); font-size: 13px; display: flex; align-items: center; gap: 8px; width: 100%; min-height: var(--touch); margin: 4px 0 12px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); color: var(--ink); cursor: pointer; }
 .editor .cm-comment-notice span { flex-grow: 1; text-align: left; }
 .editor .cm-comment-notice b { color: var(--accent); font-weight: 500; }
 
